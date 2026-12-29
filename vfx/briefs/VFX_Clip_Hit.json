@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "effect_id": "VFX_Clip_Hit",
+  "role": "frequent hit",
+  "style": "cut-paper cartoon, flat colours, crisp edges, 2D portrait game",
+  "dominant_shape": "small jagged paper star",
+  "palette": {
+    "core": [
+      255,
+      247,
+      234
+    ],
+    "body": [
+      255,
+      209,
+      102
+    ],
+    "dark": [
+      42,
+      28,
+      63
+    ],
+    "matter": [
+      240,
+      57,
+      77
+    ]
+  },
+  "delivery": {
+    "kind": "melee"
+  },
+  "anchor": "impact",
+  "beats": [
+    {
+      "frame": 2,
+      "name": "contact",
+      "expect": "Star snaps open with one metal glint"
+    },
+    {
+      "frame": 8,
+      "name": "body",
+      "expect": "Yellow star keeps its cut edge after the glint is gone"
+    },
+    {
+      "frame": 24,
+      "name": "tail",
+      "expect": "Only a few paper scraps falling"
+    }
+  ],
+  "layer_plan": [
+    {
+      "name": "0:Anticipation",
+      "role": "anticipation",
+      "primitive": "Sprite T_Glow01",
+      "exit": "gone by absolute f3"
+    },
+    {
+      "name": "1:Paper star",
+      "role": "paper star",
+      "primitive": "Sprite T_PaperBurst01",
+      "exit": "gone by absolute f13"
+    },
+    {
+      "name": "2:Paper star core",
+      "role": "paper star core",
+      "primitive": "Sprite T_PaperBurst01",
+      "exit": "gone by absolute f10"
+    },
+    {
+      "name": "3:Metal glint",
+      "role": "metal glint",
+      "primitive": "Sprite T_Flare01",
+      "exit": "gone by absolute f6"
+    },
+    {
+      "name": "4:Metal sparks",
+      "role": "metal sparks",
+      "primitive": "Sprite T_Spark01",
+      "exit": "gone by absolute f15"
+    },
+    {
+      "name": "5:Scraps",
+      "role": "scraps",
+      "primitive": "Sprite T_PaperScrap01",
+      "exit": "gone by absolute f28"
+    }
+  ],
+  "acceptance": [
+    "Reads in under a third of a second without hiding the hostile"
+  ],
+  "avoid": [
+    "A full-screen flash for an ordinary hit"
+  ]
+}

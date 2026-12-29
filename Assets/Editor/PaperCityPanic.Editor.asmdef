@@ -1,0 +1,8 @@
+{
+    "name": "PaperCityPanic.Editor",
+    "rootNamespace": "PaperCityPanic.EditorTools",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ]
+}

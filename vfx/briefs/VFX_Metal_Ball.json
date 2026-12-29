@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "effect_id": "VFX_Metal_Ball",
+  "role": "charged finisher with splash",
+  "style": "cut-paper cartoon, flat colours, crisp edges, 2D portrait game",
+  "dominant_shape": "large two-tone jagged paper star",
+  "palette": {
+    "core": [
+      255,
+      247,
+      234
+    ],
+    "body": [
+      255,
+      209,
+      102
+    ],
+    "dark": [
+      42,
+      28,
+      63
+    ],
+    "matter": [
+      240,
+      57,
+      77
+    ]
+  },
+  "delivery": {
+    "kind": "melee"
+  },
+  "anchor": "impact",
+  "beats": [
+    {
+      "frame": 3,
+      "name": "contact",
+      "expect": "White flash and layered star at the same moment"
+    },
+    {
+      "frame": 12,
+      "name": "body",
+      "expect": "Orange and yellow star with dark backing still clear"
+    },
+    {
+      "frame": 30,
+      "name": "tail",
+      "expect": "Scraps falling, ring gone"
+    }
+  ],
+  "layer_plan": [
+    {
+      "name": "0:Anticipation",
+      "role": "anticipation",
+      "primitive": "Sprite T_Glow01",
+      "exit": "gone by absolute f4"
+    },
+    {
+      "name": "1:Dark backing star",
+      "role": "dark backing star",
+      "primitive": "Sprite T_PaperBurst01",
+      "exit": "gone by absolute f19"
+    },
+    {
+      "name": "2:Orange star",
+      "role": "orange star",
+      "primitive": "Sprite T_PaperBurst01",
+      "exit": "gone by absolute f19"
+    },
+    {
+      "name": "3:Yellow star",
+      "role": "yellow star",
+      "primitive": "Sprite T_PaperBurst01",
+      "exit": "gone by absolute f16"
+    },
+    {
+      "name": "4:Cream core",
+      "role": "cream core",
+      "primitive": "Sprite T_PaperBurst01",
+      "exit": "gone by absolute f12"
+    },
+    {
+      "name": "5:Contact flash",
+      "role": "contact flash",
+      "primitive": "Sprite T_Flare01",
+      "exit": "gone by absolute f8"
+    },
+    {
+      "name": "6:Area ring",
+      "role": "area ring",
+      "primitive": "Ring ",
+      "exit": "gone by absolute f17"
+    },
+    {
+      "name": "7:Metal sparks streaks",
+      "role": "metal sparks streaks",
+      "primitive": "Sprite T_Spark01",
+      "exit": "gone by absolute f13"
+    },
+    {
+      "name": "8:Metal sparks",
+      "role": "metal sparks",
+      "primitive": "Sprite T_Spark01",
+      "exit": "gone by absolute f20"
+    },
+    {
+      "name": "9:Metal sparks heavy",
+      "role": "metal sparks heavy",
+      "primitive": "Sprite T_Spark01",
+      "exit": "gone by absolute f28"
+    },
+    {
+      "name": "10:Orange scraps",
+      "role": "orange scraps",
+      "primitive": "Sprite T_PaperScrap01",
+      "exit": "gone by absolute f44"
+    },
+    {
+      "name": "11:Cream scraps",
+      "role": "cream scraps",
+      "primitive": "Sprite T_PaperScrap01",
+      "exit": "gone by absolute f43"
+    }
+  ],
+  "acceptance": [
+    "Clearly bigger than Clip Hit",
+    "The thin ring matches the splash radius"
+  ],
+  "avoid": [
+    "Realistic fire or grey smoke"
+  ]
+}

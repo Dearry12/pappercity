@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68e1e45059b8f6c8c7b981c9e8aef872, type: 3}
+  m_Name: Sewing
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.WorldDefinition
+  title: Sewing Box Village
+  mapPicture: {fileID: 21300000, guid: 1daf609d7dd426e2a1f60c79cc8120b5, type: 3}
+  mapBox: {fileID: 21300000, guid: 32e96f6938b6542d602c21790d0e3793, type: 3}
+  levels: 
+  - {fileID: 11400000, guid: 880d6decc4ffadeeb20ceeb2801ea45f, type: 2}
+  - {fileID: 11400000, guid: 9910fb63891c9cacb66b982284b4c30d, type: 2}
+  - {fileID: 11400000, guid: 9da740b4064aa57efec42d7c35a8a489, type: 2}
+  - {fileID: 11400000, guid: 3984e384f2a6f2722f625dd088186894, type: 2}
+  - {fileID: 11400000, guid: 316cd4bf4e7e8cef2d5e44d8b9ed902f, type: 2}
+  music: {fileID: 8300000, guid: cc4a74eeb1a1e7bcb8eca2feeadf1152, type: 3}
+  people: 
+  - {fileID: 21300000, guid: e51734f57782cb0bdcb48bf397da010e, type: 3}
+  - {fileID: 21300000, guid: 2eb4e063823ea999d19887e6910a4668, type: 3}
+  - {fileID: 21300000, guid: 6f966989bca93e52b0fd0347c68a51a5, type: 3}
+  tutorial: {fileID: 0}
+  surprise: 3
+  surpriseItem: {fileID: 11400000, guid: 691ad79576ad6db0656f1fed499618a8, type: 2}
+  hardDrops:  []
+  trophy: {fileID: 21300000, guid: c68e4d9abcdcf31be1804b8fff8f308d, type: 3}
+  trophyTitle: Pincushion King
+  trophyMessage: Put every needle back in the cushion, and count them.
+  room: {fileID: 21300000, guid: 9c9ce58f823322426741512c7c19ca35, type: 3}
+  boxInside: {fileID: 21300000, guid: 61d28d44e26a0415943b609a498bbeb3, type: 3}
+  boxFrame: {fileID: 21300000, guid: 8a2b431a9730c46ad54d11b8043f58e3, type: 3}
+  ground: {fileID: 21300000, guid: 03c766b82914c3dd0ebc1b52f2f3fa20, type: 3}
+  buildings: 
+  - {fileID: 21300000, guid: 31cac0a580886a042d31c7125897ec78, type: 3}
+  - {fileID: 21300000, guid: 3751040557968b46003989771fe985a6, type: 3}
+  - {fileID: 21300000, guid: 355692eee2a47ebba4a74c84c07a2ed0, type: 3}
+  - {fileID: 21300000, guid: 82a168e378a656e36b8616bc1354afd6, type: 3}
+  - {fileID: 21300000, guid: 4963c3c5fa853d9863f62a650fe67964, type: 3}
+  - {fileID: 21300000, guid: 2ba4897eeecf03c869a4fe2ef94967e8, type: 3}
+  roofs: 
+  - {fileID: 21300000, guid: 9d6cd868cf5d01526bab9cba5136d27e, type: 3}
+  - {fileID: 21300000, guid: 6a7bb8d768a5fcf8f1603e4da3677042, type: 3}
+  - {fileID: 21300000, guid: 19ff591f9c80c9fc70eed217e730c4a7, type: 3}
+  - {fileID: 21300000, guid: b1abe3eee0b9192838ad949afe555273, type: 3}
+  - {fileID: 21300000, guid: 4e4404cf83702e0c3f1b3d470cc93e23, type: 3}
+  - {fileID: 21300000, guid: 19e3078718b58a3ed7008dfb6be5efa2, type: 3}

@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c660a6cdf4bb14983b9d1816f0c472ca, type: 3}
+  m_Name: Sewing4
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.LevelDefinition
+  title: Tangled Thread
+  duration: 60
+  startInterval: 1.45
+  endInterval: 0.95
+  drops: 
+  - item: {fileID: 11400000, guid: 04cd257525b4bc3d5020039b6257f1cd, type: 2}
+    unlockTime: 0
+    chance: 2
+  - item: {fileID: 11400000, guid: 3c28e0f968809fe1a2da3cb8678e01af, type: 2}
+    unlockTime: 0
+    chance: 2.2
+  - item: {fileID: 11400000, guid: f9fa7e370ab018892f10bc0c98936d9f, type: 2}
+    unlockTime: 0
+    chance: 1
+  - item: {fileID: 11400000, guid: e5d954b6aae26ecac4120985d84e6570, type: 2}
+    unlockTime: 2
+    chance: 2.4
+  - item: {fileID: 11400000, guid: 065768ad4af17024257a2ad05200d6b2, type: 2}
+    unlockTime: 6
+    chance: 1.5
+  - item: {fileID: 11400000, guid: 698ebcd12bee4ab92d4a56b7e4b029c5, type: 2}
+    unlockTime: 14
+    chance: 1
+  - item: {fileID: 11400000, guid: 730a39898466745e6ee8da6c72001506, type: 2}
+    unlockTime: 18
+    chance: 0.45
+  hasPanic: 1
+  boss: {fileID: 0}
+  bossTime: 0
+  hasSurprise: 1
+  people: 2
+  magicCount: 2
+  gifts: 0
+  magic: 
+  - {fileID: 11400000, guid: a1601f779e093840f5bdcf3bd3a1f6ed, type: 2}
+  - {fileID: 11400000, guid: fb41a8016fcb313eefcf5637edb6274f, type: 2}
+  - {fileID: 11400000, guid: 718fd6ba05fb7b4ca10f7bd9d6ae795f, type: 2}

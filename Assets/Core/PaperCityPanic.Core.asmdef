@@ -1,0 +1,7 @@
+{
+    "name": "PaperCityPanic.Core",
+    "rootNamespace": "PaperCityPanic.Core",
+    "references": [],
+    "autoReferenced": true,
+    "noEngineReferences": true
+}

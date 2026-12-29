@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef0fa62674649f8dcca5066b8160faa0, type: 3}
+  m_Name: Patchwork
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.CraftItem
+  title: Patchwork
+  price: 80
+  endlessScore: 0
+  kind: 1
+  picture: {fileID: 21300000, guid: e2051fda9ee0a2b920421636f67b059e, type: 3}
+  places:  []
+  sortingOrder: 0
+  motion: 0
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  look: 
+    normal: {fileID: 21300000, guid: e2051fda9ee0a2b920421636f67b059e, type: 3}
+    pull: {fileID: 21300000, guid: c4672f285bb5601db99bcf5937a0fc89, type: 3}
+    empty: {fileID: 21300000, guid: a9b980fc2f7de58bbb6f0a240aec8889, type: 3}
+    hurt: {fileID: 21300000, guid: 4127c8af444602f282cdfd7f0ca9c66b, type: 3}
+    stunned: {fileID: 21300000, guid: da3f7da2fad17d1d3e8d8a852fff6af0, type: 3}
+    happy: {fileID: 21300000, guid: a4edf1de2afc1b5f670fd4f78c50425f, type: 3}
+    shout: {fileID: 21300000, guid: 87b9fdca0269376a80fdcd3ba5344cb3, type: 3}
+    scared: {fileID: 21300000, guid: 389ead87d0eef40b46dbab9f0976c59b, type: 3}
+    blink: {fileID: 21300000, guid: 8dd0dc9a0b744c81bbc9286a86b21bd5, type: 3}
+    strain: {fileID: 21300000, guid: fbf1597e005abb1b241d7df9f11578bf, type: 3}

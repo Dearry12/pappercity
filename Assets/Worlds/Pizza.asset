@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68e1e45059b8f6c8c7b981c9e8aef872, type: 3}
+  m_Name: Pizza
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.WorldDefinition
+  title: Pizza Box Town
+  mapPicture: {fileID: 21300000, guid: c4e676a08f5587f95c1ca302657c4235, type: 3}
+  mapBox: {fileID: 21300000, guid: fc2a94a61028fee0655cdb23510cb4f4, type: 3}
+  levels: 
+  - {fileID: 11400000, guid: aab382522a7c0501a4037af8ae1910ba, type: 2}
+  - {fileID: 11400000, guid: b6b06481792ceef7ffeca04bb510d678, type: 2}
+  - {fileID: 11400000, guid: a7061197b37f04e3f02b433aaaff2bdc, type: 2}
+  - {fileID: 11400000, guid: dfa90f66abd3aca07e95e6ba3c9aacc9, type: 2}
+  - {fileID: 11400000, guid: 00bbaa4a73f2cabc7add37b86d67c5d8, type: 2}
+  music: {fileID: 8300000, guid: 6bd6571f6c76f1b9f415e706462c6c92, type: 3}
+  people: 
+  - {fileID: 21300000, guid: c179f2ed768c0a2bfcf48cb61a74ef1e, type: 3}
+  - {fileID: 21300000, guid: 272938f1214e06c8658fe75b90ff3ee3, type: 3}
+  - {fileID: 21300000, guid: e490dbdc94c47be54ad39a31fc287162, type: 3}
+  tutorial: {fileID: 0}
+  surprise: 2
+  surpriseItem: {fileID: 0}
+  hardDrops:  []
+  trophy: {fileID: 21300000, guid: 02866424b6e3f4a065baf78a36e1fe24, type: 3}
+  trophyTitle: Pizza Cutter
+  trophyMessage: Blades sleep in a sleeve, never loose in a drawer.
+  room: {fileID: 21300000, guid: 533fe0824c013f518115de6ed9e2bc8c, type: 3}
+  boxInside: {fileID: 21300000, guid: bdabbeec6cbd15651448d9ee1ec3dcfa, type: 3}
+  boxFrame: {fileID: 21300000, guid: 20f50bd63a47a4c9a49cffd5b93c4b4e, type: 3}
+  ground: {fileID: 21300000, guid: d88c7f9f3cc1655170e61e92aebe5085, type: 3}
+  buildings: 
+  - {fileID: 21300000, guid: ad3b7d8523f3adfe5f0606505fd02c7a, type: 3}
+  - {fileID: 21300000, guid: 9250e8c615676d3994b1a9919d924f97, type: 3}
+  - {fileID: 21300000, guid: b7bcd35f3487d36c810bf55ee9e65829, type: 3}
+  - {fileID: 21300000, guid: ae1676ea00632a145f24f2e52d260b6b, type: 3}
+  - {fileID: 21300000, guid: bec9c506a00bb585431f57089bb807eb, type: 3}
+  - {fileID: 21300000, guid: df6c003ab440f21391a31a72694223b2, type: 3}
+  roofs: 
+  - {fileID: 21300000, guid: 8ce16feaec9a2be5c8ae2b2a64d7b641, type: 3}
+  - {fileID: 21300000, guid: d9cf95eeff2bc1f039a8e4e8ae28d081, type: 3}
+  - {fileID: 21300000, guid: a9c92843bc8f37fb38ebfd1d1ee68a50, type: 3}
+  - {fileID: 21300000, guid: da73d8394d6280166dbaef10b81c3076, type: 3}
+  - {fileID: 21300000, guid: 422cd00b9d6b50beefeb27600b49b594, type: 3}
+  - {fileID: 21300000, guid: c2024263fb57b76c8925836c7480396b, type: 3}

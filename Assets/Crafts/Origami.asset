@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef0fa62674649f8dcca5066b8160faa0, type: 3}
+  m_Name: Origami
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.CraftItem
+  title: Origami
+  price: 0
+  endlessScore: 15000
+  kind: 1
+  picture: {fileID: 21300000, guid: fd29f4ee96ceb53e14ea69849022335d, type: 3}
+  places:  []
+  sortingOrder: 0
+  motion: 0
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  look: 
+    normal: {fileID: 21300000, guid: fd29f4ee96ceb53e14ea69849022335d, type: 3}
+    pull: {fileID: 21300000, guid: c5493dda46fd0e253d60c21a5256ef2a, type: 3}
+    empty: {fileID: 21300000, guid: 682eb13658e32c34d159889f7eb55ce2, type: 3}
+    hurt: {fileID: 21300000, guid: f4010bce29a86cf94e226111c8133193, type: 3}
+    stunned: {fileID: 21300000, guid: 88f63d9942a96a2f3bf644e6c6f0e86e, type: 3}
+    happy: {fileID: 21300000, guid: 58472262834ce5df098927e9bc6bd018, type: 3}
+    shout: {fileID: 21300000, guid: 6d36593ba9bb9345f1501baf0b94e592, type: 3}
+    scared: {fileID: 21300000, guid: d19c71457c9ad09e2195437a4919152d, type: 3}
+    blink: {fileID: 21300000, guid: b68aad07862a45f5540c7a90663edb9d, type: 3}
+    strain: {fileID: 21300000, guid: 366f0218efe25c73b7b98d3d2e14c105, type: 3}

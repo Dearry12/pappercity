@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68e1e45059b8f6c8c7b981c9e8aef872, type: 3}
+  m_Name: Garden
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.WorldDefinition
+  title: Garden Crate
+  mapPicture: {fileID: 21300000, guid: 1dab08b89135f592b9f0cbd7c1fcc701, type: 3}
+  mapBox: {fileID: 21300000, guid: 324ac391de5994f11388529796095058, type: 3}
+  levels: 
+  - {fileID: 11400000, guid: 6716c190f6d241e05f1a263288c54b59, type: 2}
+  - {fileID: 11400000, guid: f6fc25216848368a1219bc2ea3b92fd1, type: 2}
+  - {fileID: 11400000, guid: 4fb1d394fca7007d86bfb270e704be14, type: 2}
+  - {fileID: 11400000, guid: d3bba222e9ec03e437dbdf4ffff2009a, type: 2}
+  - {fileID: 11400000, guid: 4cc5587bd49e217cc63b9587616171b0, type: 2}
+  music: {fileID: 8300000, guid: 781a457ff14073f2fed46a28cd438573, type: 3}
+  people: 
+  - {fileID: 21300000, guid: e91821ecd8d77f4e795ee51270c9d1e8, type: 3}
+  - {fileID: 21300000, guid: 6591573795d5ca73dbcd060b770dc2e1, type: 3}
+  - {fileID: 21300000, guid: 2eb4e063823ea999d19887e6910a4668, type: 3}
+  tutorial: {fileID: 0}
+  surprise: 5
+  surpriseItem: {fileID: 0}
+  hardDrops:  []
+  trophy: {fileID: 21300000, guid: 777a5053d594dbfead3e0b1eb83bbb5a, type: 3}
+  trophyTitle: The Old Rake
+  trophyMessage: Hang it up with the teeth to the wall, and never leave it in the grass.
+  room: {fileID: 21300000, guid: ce3e3d0461528f851236bb95458572af, type: 3}
+  boxInside: {fileID: 21300000, guid: f8c53b0f66a11061bfa1994c2a853a99, type: 3}
+  boxFrame: {fileID: 21300000, guid: 7ac26ee6f579f62ab5368fd389ae9811, type: 3}
+  ground: {fileID: 21300000, guid: e8459c31bf9ddad486a2be9b834416e7, type: 3}
+  buildings: 
+  - {fileID: 21300000, guid: f358786ce5418d471c5deee0a4fd3981, type: 3}
+  - {fileID: 21300000, guid: 13ea24860fb65415fe24dd0066d3202f, type: 3}
+  - {fileID: 21300000, guid: 73f29dff22bf88e235d51e4fcb0b8a39, type: 3}
+  - {fileID: 21300000, guid: 2096ca786eddcce49c78c3211c96ff38, type: 3}
+  - {fileID: 21300000, guid: 16d1e47dbbaa4814f03fc8d65867a806, type: 3}
+  - {fileID: 21300000, guid: 9538e7b543d817b3502f70e73e455728, type: 3}
+  roofs: 
+  - {fileID: 21300000, guid: 27743db24afe960226cad36f4195636a, type: 3}
+  - {fileID: 21300000, guid: 93a2f9b022f79c8107a392268a9f91c2, type: 3}
+  - {fileID: 21300000, guid: 5c9511dd7235855e9e93ea18e9b50d3a, type: 3}
+  - {fileID: 21300000, guid: b4c23ae251dc439865d33699131191e2, type: 3}
+  - {fileID: 21300000, guid: 6c0871f902baff9da5fd670a8b147ce9, type: 3}
+  - {fileID: 21300000, guid: bff9a8621cff9b5a631cf4e0ff7bfde3, type: 3}

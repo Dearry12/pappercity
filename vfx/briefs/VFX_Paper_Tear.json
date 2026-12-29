@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "effect_id": "VFX_Paper_Tear",
+  "role": "damage to the city",
+  "style": "cut-paper cartoon, flat colours, crisp edges, 2D portrait game",
+  "dominant_shape": "bright slit with torn strips thrown up",
+  "palette": {
+    "core": [
+      255,
+      247,
+      234
+    ],
+    "body": [
+      255,
+      209,
+      102
+    ],
+    "dark": [
+      42,
+      28,
+      63
+    ],
+    "matter": [
+      240,
+      57,
+      77
+    ]
+  },
+  "delivery": {
+    "kind": "melee"
+  },
+  "anchor": "impact",
+  "beats": [
+    {
+      "frame": 1,
+      "name": "cut",
+      "expect": "One bright line across the roof"
+    },
+    {
+      "frame": 10,
+      "name": "body",
+      "expect": "Torn strips rising above the roof"
+    },
+    {
+      "frame": 40,
+      "name": "tail",
+      "expect": "Strips and coloured scraps drifting down"
+    }
+  ],
+  "layer_plan": [
+    {
+      "name": "0:Cut line",
+      "role": "cut line",
+      "primitive": "Sprite T_Streak01",
+      "exit": "gone by absolute f10"
+    },
+    {
+      "name": "1:Torn burst",
+      "role": "torn burst",
+      "primitive": "Sprite T_PaperBurst01",
+      "exit": "gone by absolute f12"
+    },
+    {
+      "name": "2:Torn burst core",
+      "role": "torn burst core",
+      "primitive": "Sprite T_PaperBurst01",
+      "exit": "gone by absolute f10"
+    },
+    {
+      "name": "3:Torn strips",
+      "role": "torn strips",
+      "primitive": "Sprite T_PaperStrip01",
+      "exit": "gone by absolute f50"
+    },
+    {
+      "name": "4:Red scraps",
+      "role": "red scraps",
+      "primitive": "Sprite T_PaperScrap01",
+      "exit": "gone by absolute f47"
+    },
+    {
+      "name": "5:Blue scraps",
+      "role": "blue scraps",
+      "primitive": "Sprite T_PaperScrap01",
+      "exit": "gone by absolute f50"
+    },
+    {
+      "name": "6:Paper dust",
+      "role": "paper dust",
+      "primitive": "Sprite T_SmokeSheet01",
+      "exit": "gone by absolute f27"
+    }
+  ],
+  "acceptance": [
+    "Reads as paper being cut, not as an explosion"
+  ],
+  "avoid": [
+    "Blood, fire or sparks"
+  ]
+}

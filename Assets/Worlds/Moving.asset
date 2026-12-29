@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68e1e45059b8f6c8c7b981c9e8aef872, type: 3}
+  m_Name: Moving
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.WorldDefinition
+  title: Moving Box Harbor
+  mapPicture: {fileID: 21300000, guid: 7224c4ebf129330eb1d523cb48adab89, type: 3}
+  mapBox: {fileID: 21300000, guid: ede277f4b1685506233c60900cb0e91a, type: 3}
+  levels: 
+  - {fileID: 11400000, guid: eb09e18b31ba01e7cdb223b4e5e33b9c, type: 2}
+  - {fileID: 11400000, guid: 00d6335ed23c3cb1e9f0024a6cfac4d4, type: 2}
+  - {fileID: 11400000, guid: c7229bd4ed6ea8a38384df199f9bcc72, type: 2}
+  - {fileID: 11400000, guid: 466a1761166c3854e2c6ee8a2a1c187b, type: 2}
+  - {fileID: 11400000, guid: 6cd338225680eced69b40900add56d65, type: 2}
+  music: {fileID: 8300000, guid: fafb4197681b06c78e55467f392d59f3, type: 3}
+  people: 
+  - {fileID: 21300000, guid: 2226c605bc08b8140fa5c563b2d49588, type: 3}
+  - {fileID: 21300000, guid: 345b1f56f9b51977f0e1fe86574cea6c, type: 3}
+  - {fileID: 21300000, guid: c6312fae689de0e36049dde467496d52, type: 3}
+  tutorial: {fileID: 0}
+  surprise: 4
+  surpriseItem: {fileID: 0}
+  hardDrops:  []
+  trophy: {fileID: 21300000, guid: 9f44550e3b9b4607d63bdb44e5ec1050, type: 3}
+  trophyTitle: The Old Saw
+  trophyMessage: Cover the teeth, and let a grown-up do the sawing.
+  room: {fileID: 21300000, guid: 54969f8aa04a0bd6057d2b5b3e948eb2, type: 3}
+  boxInside: {fileID: 21300000, guid: 57856fac4a40619dbc620e39c7685470, type: 3}
+  boxFrame: {fileID: 21300000, guid: 9786efbb245dc3aad8965ac8f245ca7b, type: 3}
+  ground: {fileID: 21300000, guid: 5603c73feafa8da819f8c2fb76d63b1c, type: 3}
+  buildings: 
+  - {fileID: 21300000, guid: 72fee94468a4573e55c6abf2a331636f, type: 3}
+  - {fileID: 21300000, guid: 7ab0029e33c597fa59b14019421ce1c3, type: 3}
+  - {fileID: 21300000, guid: 653104ca39dafa47582368d7a667d06d, type: 3}
+  - {fileID: 21300000, guid: a471a0e9f00698bbf41304a706c55ead, type: 3}
+  - {fileID: 21300000, guid: ee3380bef65840a26a198e6ed8cca06b, type: 3}
+  - {fileID: 21300000, guid: 851ab6a29e3c3b1527f4280b6a0c27f7, type: 3}
+  roofs: 
+  - {fileID: 21300000, guid: 2091edb0c33e9c075b7c8da7c2b1d4d4, type: 3}
+  - {fileID: 21300000, guid: a63b0cb7482afdceb43844590b310b73, type: 3}
+  - {fileID: 21300000, guid: 967e0a26eaf72f3998ca17553af19bd8, type: 3}
+  - {fileID: 21300000, guid: 8d8d2be5490818ea27d41ef0fd3ba692, type: 3}
+  - {fileID: 21300000, guid: b914389ef991a0ca110dc98e5d3e9fd3, type: 3}
+  - {fileID: 21300000, guid: ab68d4151890a00e9d77769dbe3efa21, type: 3}

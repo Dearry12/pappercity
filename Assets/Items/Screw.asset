@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8586734c94bb8c513796b4b0ce5e5711, type: 3}
+  m_Name: Screw
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.ItemDefinition
+  role: 1
+  shape: 0
+  size: {x: 0.55, y: 1.6}
+  pictures: 
+  - {fileID: 21300000, guid: b5335ab7f57ec63834a852aa33d874f5, type: 3}
+  asleepPicture: {fileID: 21300000, guid: 0b635ed9348f322a2c927dc2fdf615f7, type: 3}
+  hurtPicture: {fileID: 21300000, guid: 0d8eb6abdd28fbb7fd9ab6a1323ae947, type: 3}
+  paperColor: {r: 1.000, g: 0.820, b: 0.400, a: 1}
+  weight: 1.4
+  fallSpeed: 2.7
+  maxSpin: 0
+  pattern: 1
+  patternAmount: 3.0
+  power: 0
+  isSingleUse: 0
+  tool: 15
+  hitPoints: 23
+  endlessHitPoints: 2.8
+  cityDamage: 15
+  score: 28
+  isLever: 0
+  isCutter: 0
+  isLight: 0
+  bands: 
+  - position: {x: 0, y: 0.02}
+    width: 0.56
+    angle: 5
+  - position: {x: 0, y: -0.26}
+    width: 0.5
+    angle: -6
+  minion: {fileID: 0}
+  minionInterval: 3
+  splitInto: {fileID: 0}
+  splitCount: 0
+  isTwin: 0

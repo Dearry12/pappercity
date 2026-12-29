@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8586734c94bb8c513796b4b0ce5e5711, type: 3}
+  m_Name: Pushpin
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.ItemDefinition
+  role: 1
+  shape: 0
+  size: {x: 0.6, y: 0.6}
+  pictures: 
+  - {fileID: 21300000, guid: cd340fb507ac230807dce73434ebb2c4, type: 3}
+  asleepPicture: {fileID: 21300000, guid: 42a3c9aa3dded6651791cfb9e38d9e8f, type: 3}
+  hurtPicture: {fileID: 21300000, guid: eb258f73d724f13a92bf4e8ef382071f, type: 3}
+  paperColor: {r: 0.941, g: 0.224, b: 0.302, a: 1}
+  weight: 1
+  fallSpeed: 4.4
+  maxSpin: 20
+  pattern: 0
+  patternAmount: 0
+  power: 0
+  isSingleUse: 0
+  tool: 1
+  hitPoints: 1
+  endlessHitPoints: 1
+  cityDamage: 10
+  score: 10
+  isLever: 0
+  isCutter: 0
+  isLight: 1
+  bands:  []
+  minion: {fileID: 0}
+  minionInterval: 3
+  splitInto: {fileID: 0}
+  splitCount: 0
+  isTwin: 0

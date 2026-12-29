@@ -1,0 +1,152 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 101}
+  - component: {fileID: 102}
+  - component: {fileID: 103}
+  m_Layer: 0
+  m_Name: Main Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &101
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!20 &102
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.2, g: 0.18, b: 0.48, a: 1}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 100
+  field of view: 60
+  orthographic: 1
+  orthographic size: 7.6
+  m_Depth: -1
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 0
+  m_AllowMSAA: 0
+--- !u!81 &103
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100}
+  m_Enabled: 1
+--- !u!1 &200
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 201}
+  - component: {fileID: 202}
+  m_Layer: 0
+  m_Name: Game
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &201
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 200}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c276454ca8fd67ab11964113f3853396, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.GameBootstrap
+  view: {fileID: 102}
+  spriteMaterial: {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  tuning: {fileID: 11400000, guid: 77e9a267fdd56c8aaee26f66b812570a, type: 2}
+  art: {fileID: 11400000, guid: dbada145138ffa4da098a7732e8dba85, type: 2}
+  sounds: {fileID: 11400000, guid: cd36698c3c1e2d8a970cbf7f25ce98bc, type: 2}
+  worlds:
+  - {fileID: 11400000, guid: d17812081b58bb536bfd7564e73aae22, type: 2}
+  - {fileID: 11400000, guid: a5944184b766fdb8c0e229bb124d7648, type: 2}
+  - {fileID: 11400000, guid: 24be8eef1e0e5d7c5233039b26a691e4, type: 2}
+  - {fileID: 11400000, guid: 1b1859d7d4709f8d17d1f258f7d6fbbe, type: 2}
+  - {fileID: 11400000, guid: 11c636a53d08388caac5ab9d0b2a6086, type: 2}
+  craftItems:
+  - {fileID: 11400000, guid: 73c734582412bb1de54ebd8a449cdf08, type: 2}
+  - {fileID: 11400000, guid: 4f12885942c4c20e611abe82803cf5b2, type: 2}
+  - {fileID: 11400000, guid: 399551cc29f5ea838c6cc3d67fc2a78e, type: 2}
+  - {fileID: 11400000, guid: 715f7c0505c10611dbdec1fbb2f9df71, type: 2}
+  - {fileID: 11400000, guid: ed19a8e6f0380fef4fe7b0f73a9a4bd3, type: 2}
+  - {fileID: 11400000, guid: a476334e70e0a94584095ec9ce758e4a, type: 2}
+  - {fileID: 11400000, guid: 2790809b80f94c0ac6c639a10852880a, type: 2}
+  - {fileID: 11400000, guid: ffd731f35951e4403a583947139b99bb, type: 2}
+  - {fileID: 11400000, guid: 5fa79c215a533cdf51d10acc9b5adf2c, type: 2}
+  - {fileID: 11400000, guid: ce2765bf9a3097561db1f6fcf91976d1, type: 2}
+  - {fileID: 11400000, guid: abb49b71b5c74e7e26b7722ede3f0a7f, type: 2}
+  - {fileID: 11400000, guid: 0db56469dbae7cb7153c46911ea3587f, type: 2}
+  - {fileID: 11400000, guid: 6241d154972bfdece7650f7b33186e6f, type: 2}
+  - {fileID: 11400000, guid: 1fd1172639b25d99d245b22ce7b134f4, type: 2}
+  - {fileID: 11400000, guid: a9e768429ef7c12d20325e2a319b181a, type: 2}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 101}
+  - {fileID: 201}

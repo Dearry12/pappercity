@@ -1,0 +1,11 @@
+{
+    "name": "PaperCityPanic.Game",
+    "rootNamespace": "PaperCityPanic.Game",
+    "references": [
+        "PaperCityPanic.Core",
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ],
+    "autoReferenced": true,
+    "noEngineReferences": false
+}

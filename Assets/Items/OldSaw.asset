@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8586734c94bb8c513796b4b0ce5e5711, type: 3}
+  m_Name: OldSaw
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.ItemDefinition
+  role: 1
+  shape: 0
+  size: {x: 3.6, y: 1.1}
+  pictures: 
+  - {fileID: 21300000, guid: cde921285989150716b9ffd91c608dde, type: 3}
+  asleepPicture: {fileID: 21300000, guid: 9f44550e3b9b4607d63bdb44e5ec1050, type: 3}
+  hurtPicture: {fileID: 21300000, guid: 941e6c3d096129100b822d153f44902c, type: 3}
+  paperColor: {r: 1.000, g: 0.820, b: 0.400, a: 1}
+  weight: 5
+  fallSpeed: 0.25
+  maxSpin: 0
+  pattern: 1
+  patternAmount: 1.4
+  power: 0
+  isSingleUse: 0
+  tool: 17
+  hitPoints: 380
+  endlessHitPoints: 30
+  cityDamage: 20
+  score: 350
+  isLever: 0
+  isCutter: 1
+  isLight: 0
+  bands:  []
+  boss: 4
+  weakSpot: {x: -1.1, y: 0}
+  minion: {fileID: 11400000, guid: baf96061ace02997273a927ffe2ab9f4, type: 2}
+  minionInterval: 3.5
+  splitInto: {fileID: 0}
+  splitCount: 0
+  isTwin: 0

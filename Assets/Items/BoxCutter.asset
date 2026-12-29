@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8586734c94bb8c513796b4b0ce5e5711, type: 3}
+  m_Name: BoxCutter
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.ItemDefinition
+  role: 1
+  shape: 0
+  size: {x: 0.6, y: 1.7}
+  pictures: 
+  - {fileID: 21300000, guid: a51e174ae60b12188e029db2cc9589e2, type: 3}
+  asleepPicture: {fileID: 21300000, guid: 621799c6dbea03522b192f341f23716b, type: 3}
+  hurtPicture: {fileID: 21300000, guid: e3a11d039b3d158e464b9f02a2052cbd, type: 3}
+  paperColor: {r: 1.000, g: 0.478, b: 0.239, a: 1}
+  weight: 1.8
+  fallSpeed: 2.3
+  maxSpin: 0
+  pattern: 3
+  patternAmount: 2.6
+  power: 0
+  isSingleUse: 0
+  tool: 16
+  hitPoints: 31
+  endlessHitPoints: 3.6
+  cityDamage: 20
+  score: 50
+  isLever: 0
+  isCutter: 1
+  isLight: 0
+  bands: 
+  - position: {x: 0, y: -0.04}
+    width: 0.66
+    angle: -4
+  - position: {x: 0, y: 0.87}
+    width: 0.64
+    angle: 5
+  - position: {x: 0, y: -0.36}
+    width: 0.52
+    angle: 4
+  minion: {fileID: 0}
+  minionInterval: 3
+  splitInto: {fileID: 0}
+  splitCount: 0
+  isTwin: 0

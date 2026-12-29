@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "effect_id": "VFX_Magnet_Pulse",
+  "role": "player special skill",
+  "style": "cut-paper cartoon, flat colours, crisp edges, 2D portrait game",
+  "dominant_shape": "thin paper rings with broken field arcs",
+  "palette": {
+    "core": [
+      255,
+      247,
+      234
+    ],
+    "body": [
+      255,
+      209,
+      102
+    ],
+    "dark": [
+      42,
+      28,
+      63
+    ],
+    "matter": [
+      240,
+      57,
+      77
+    ]
+  },
+  "delivery": {
+    "kind": "self"
+  },
+  "anchor": "caster",
+  "beats": [
+    {
+      "frame": 6,
+      "name": "gather",
+      "expect": "Light pulled in towards the magnet"
+    },
+    {
+      "frame": 11,
+      "name": "release",
+      "expect": "Glint, first ring starts"
+    },
+    {
+      "frame": 28,
+      "name": "body",
+      "expect": "Rings and arcs far from the magnet"
+    },
+    {
+      "frame": 50,
+      "name": "tail",
+      "expect": "Lifted scraps slowing down"
+    }
+  ],
+  "layer_plan": [
+    {
+      "name": "0:Gather",
+      "role": "gather",
+      "primitive": "Sprite T_Glow01",
+      "exit": "gone by absolute f11"
+    },
+    {
+      "name": "1:Pole charge",
+      "role": "pole charge",
+      "primitive": "Sprite T_Glow01",
+      "exit": "gone by absolute f12"
+    },
+    {
+      "name": "2:Release glint",
+      "role": "release glint",
+      "primitive": "Sprite T_Flare01",
+      "exit": "gone by absolute f16"
+    },
+    {
+      "name": "3:Field ring 1",
+      "role": "field ring 1",
+      "primitive": "Ring ",
+      "exit": "gone by absolute f35"
+    },
+    {
+      "name": "4:Field ring 2",
+      "role": "field ring 2",
+      "primitive": "Ring ",
+      "exit": "gone by absolute f40"
+    },
+    {
+      "name": "5:Field ring 3",
+      "role": "field ring 3",
+      "primitive": "Ring ",
+      "exit": "gone by absolute f43"
+    },
+    {
+      "name": "6:Field arcs",
+      "role": "field arcs",
+      "primitive": "Ring T_WispTrail01",
+      "exit": "gone by absolute f40"
+    },
+    {
+      "name": "7:Lifted cream",
+      "role": "lifted cream",
+      "primitive": "Sprite T_PaperScrap01",
+      "exit": "gone by absolute f61"
+    },
+    {
+      "name": "8:Lifted red",
+      "role": "lifted red",
+      "primitive": "Sprite T_PaperScrap01",
+      "exit": "gone by absolute f60"
+    }
+  ],
+  "acceptance": [
+    "Reads as a magnetic field sweeping outward",
+    "Hostiles stay visible through the rings"
+  ],
+  "avoid": [
+    "Lightning bolts",
+    "A filled glowing disc"
+  ]
+}

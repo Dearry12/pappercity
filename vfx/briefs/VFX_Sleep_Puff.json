@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "effect_id": "VFX_Sleep_Puff",
+  "role": "defeated hostile falls asleep",
+  "style": "cut-paper cartoon, flat colours, crisp edges, 2D portrait game",
+  "dominant_shape": "soft paper puff with small stars",
+  "palette": {
+    "core": [
+      255,
+      247,
+      234
+    ],
+    "body": [
+      255,
+      209,
+      102
+    ],
+    "dark": [
+      42,
+      28,
+      63
+    ],
+    "matter": [
+      240,
+      57,
+      77
+    ]
+  },
+  "delivery": {
+    "kind": "melee"
+  },
+  "anchor": "impact",
+  "beats": [
+    {
+      "frame": 4,
+      "name": "start",
+      "expect": "Soft puff around the hostile"
+    },
+    {
+      "frame": 16,
+      "name": "body",
+      "expect": "Small stars floating up"
+    },
+    {
+      "frame": 38,
+      "name": "tail",
+      "expect": "Last stars thinning out"
+    }
+  ],
+  "layer_plan": [
+    {
+      "name": "0:Soft puff",
+      "role": "soft puff",
+      "primitive": "Sprite T_SmokeSheet01",
+      "exit": "gone by absolute f30"
+    },
+    {
+      "name": "1:Paper stars",
+      "role": "paper stars",
+      "primitive": "Sprite T_PaperBurst01",
+      "exit": "gone by absolute f41"
+    },
+    {
+      "name": "2:Lilac scraps",
+      "role": "lilac scraps",
+      "primitive": "Sprite T_PaperScrap01",
+      "exit": "gone by absolute f44"
+    }
+  ],
+  "acceptance": [
+    "Calm, clearly different from an attack hit"
+  ],
+  "avoid": [
+    "Death burst",
+    "White attack flash"
+  ]
+}

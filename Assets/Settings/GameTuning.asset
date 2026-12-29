@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1246a1d6d02a6bbbb8e23c3061f2b45, type: 3}
+  m_Name: GameTuning
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.GameTuning
+  comboTime: 3
+  seed: 0
+  warningTime: 0.8
+  supplyInterval: 1.5
+  startAmmo: 6
+  maxAmmo: 8
+  followSpeed: 32.2
+  slowPerWeight: 0.02
+  fingerOffset: 1.5
+  reach: 2.875
+  chargeTime: 0.5
+  tapShare: 0.3
+  aimGrace: 0.25
+  pullSpeed: 17.25
+  pullAcceleration: 126.5
+  returnSpeed: 16.1
+  grabDistance: 0.75
+  safeTime: 1.2
+  recoverTime: 7
+  stunTime: 3
+  dropOnHit: 2
+  capacity: 6
+  stickInterval: 0.12
+  clumpRadius: 0.45
+  touchDelay: 0.8
+  shotSpeed: 27.6
+  shotInterval: 0.05
+  shotTime: 1.2
+  bounceRange: 4
+  knockback: 4
+  splashRadius: 1.6
+  splashDamage: 1
+  ballShake: 0.16
+  sparkTargets: 2
+  sparkRange: 5.2
+  scatterMin: 2.9
+  scatterMax: 5.75
+  pulseCost: 12
+  pulseLift: 8
+  pulseSlowTime: 2
+  pulseCallTime: 1.5
+  ballHitStop: 0.06
+  hurtHitStop: 0.08
+  hitShake: 0.06
+  pulseShake: 0.3
+  magnetShake: 0.2
+  cityShake: 0.28
+  showFps: 0

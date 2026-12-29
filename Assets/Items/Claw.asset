@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8586734c94bb8c513796b4b0ce5e5711, type: 3}
+  m_Name: Claw
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.ItemDefinition
+  role: 1
+  shape: 0
+  size: {x: 0.9, y: 1.7}
+  pictures: 
+  - {fileID: 21300000, guid: c7a24b9ce9cb70e445c0245f9f8fab7a, type: 3}
+  asleepPicture: {fileID: 21300000, guid: 38a3c4c4e4e9dce8e27becf2d882bb93, type: 3}
+  hurtPicture: {fileID: 21300000, guid: b4a20d203210d3ac1b0a54c27f5a3fc7, type: 3}
+  paperColor: {r: 1.000, g: 0.820, b: 0.400, a: 1}
+  weight: 2
+  fallSpeed: 2.4
+  maxSpin: 0
+  pattern: 2
+  patternAmount: 2.2
+  power: 0
+  isSingleUse: 0
+  tool: 22
+  hitPoints: 36
+  endlessHitPoints: 2.6
+  cityDamage: 16
+  score: 45
+  isLever: 0
+  isCutter: 0
+  isLight: 0
+  bands: 
+  - position: {x: 0, y: 0.62}
+    width: 0.32
+    angle: -5
+  - position: {x: 0, y: -0.36}
+    width: 0.86
+    angle: 4
+  minion: {fileID: 0}
+  minionInterval: 3
+  splitInto: {fileID: 0}
+  splitCount: 0
+  isTwin: 0
+  isThief: 1
+  hasDemo: 1
+  demo: 10

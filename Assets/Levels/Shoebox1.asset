@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c660a6cdf4bb14983b9d1816f0c472ca, type: 3}
+  m_Name: Shoebox1
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.LevelDefinition
+  title: Pushpin Rain
+  duration: 40
+  startInterval: 2.2
+  endInterval: 1.5
+  drops: 
+  - item: {fileID: 11400000, guid: 04cd257525b4bc3d5020039b6257f1cd, type: 2}
+    unlockTime: 0
+    chance: 4
+  - item: {fileID: 11400000, guid: f9fa7e370ab018892f10bc0c98936d9f, type: 2}
+    unlockTime: 0
+    chance: 1
+  - item: {fileID: 11400000, guid: 421dc93a42101b89c1f637ded107c5ab, type: 2}
+    unlockTime: 2
+    chance: 3
+  hasPanic: 0
+  boss: {fileID: 0}
+  bossTime: 0
+  hasSurprise: 0
+  people: 0
+  magicCount: 0
+  gifts: 0
+  magic: []

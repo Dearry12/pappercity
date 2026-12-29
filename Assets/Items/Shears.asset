@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8586734c94bb8c513796b4b0ce5e5711, type: 3}
+  m_Name: Shears
+  m_EditorClassIdentifier: PaperCityPanic.Game::PaperCityPanic.Game.ItemDefinition
+  role: 1
+  shape: 0
+  size: {x: 0.9, y: 1.8}
+  pictures: 
+  - {fileID: 21300000, guid: 33d917c6b0c4a57411e992889b5a6120, type: 3}
+  asleepPicture: {fileID: 21300000, guid: 6dc7b4c21f5a324596c694929ae8c89a, type: 3}
+  hurtPicture: {fileID: 21300000, guid: 89ac1dbb925cc33b588188c435627087, type: 3}
+  paperColor: {r: 0.560, g: 0.480, b: 0.900, a: 1}
+  weight: 2.2
+  fallSpeed: 2.0
+  maxSpin: 0
+  pattern: 0
+  patternAmount: 0
+  power: 0
+  isSingleUse: 0
+  tool: 23
+  hitPoints: 52
+  endlessHitPoints: 3.2
+  cityDamage: 20
+  score: 60
+  isLever: 0
+  isCutter: 1
+  isLight: 0
+  bands: 
+  - position: {x: 0, y: -0.36}
+    width: 0.5
+    angle: -5
+  - position: {x: 0, y: -0.6}
+    width: 0.44
+    angle: 5
+  - position: {x: 0, y: 0.3}
+    width: 0.42
+    angle: -3
+  minion: {fileID: 0}
+  minionInterval: 3
+  splitInto: {fileID: 0}
+  splitCount: 0
+  isTwin: 0
+  openPicture: {fileID: 21300000, guid: 6379bc19ce695bed983ed997237e36d6, type: 3}
+  hasDemo: 1
+  demo: 11
