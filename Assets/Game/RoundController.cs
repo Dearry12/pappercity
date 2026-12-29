@@ -156,9 +156,9 @@ namespace PaperCityPanic.Game
             Super = new SuperMeter(mode.SuperNeed, mode.SuperCharge);
             Effects = PaperEffects.Create(paperUi.Art, gameShapes);
             float bossShare = level.boss != null ? level.bossTime / level.duration : 0f;
-            hud = Hud.Create(paperUi, round, bossShare, gameTuning.showFps, mode.Run != null, Pause, UseSkill);
+            hud = Hud.Create(paperUi, round, bossShare, gameTuning.showFps, Pause, UseSkill);
             hud.ShowChallenge(Challenge);
-            if (mode.Run != null) hud.gameObject.AddComponent<EndlessHud>().Setup(paperUi, mode.Run, () => Play(SoundId.Star));
+            if (mode.Run != null) hud.gameObject.AddComponent<EndlessHud>().Setup(paperUi, mode.Run, Super, () => Play(SoundId.Star));
             if (mode.Twist == Twist.Blackout || Challenge.IsDark) Blackout.Create(this, paperUi.Art, gameShapes);
         }
 

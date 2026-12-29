@@ -13,7 +13,6 @@ namespace PaperCityPanic.Game
         private const float SuperBeat = 0.07f;
         private const float SuperBar = 360f;
         private const float SuperTop = -196f;
-        private const float SuperBelowGifts = -410f;
         private const float StarSize = 92f;
         private const float BarWidth = 560f;
         private const float BarHeight = 46f;
@@ -60,16 +59,16 @@ namespace PaperCityPanic.Game
         private float cityPunch;
         private float lastCity = 100f;
 
-        public static Hud Create(PaperUi ui, RoundState round, float bossShare, bool showFps, bool isEndless, Action onPause, Action onPulse)
+        public static Hud Create(PaperUi ui, RoundState round, float bossShare, bool showFps, Action onPause, Action onPulse)
         {
             RectTransform root = ui.Group("Hud");
             var hud = root.gameObject.AddComponent<Hud>();
             hud.ui = ui;
-            hud.Build(root, round, bossShare, showFps, isEndless, onPause, onPulse);
+            hud.Build(root, round, bossShare, showFps, onPause, onPulse);
             return hud;
         }
 
-        private void Build(RectTransform root, RoundState round, float bossShare, bool showFps, bool isEndless, Action onPause, Action onPulse)
+        private void Build(RectTransform root, RoundState round, float bossShare, bool showFps, Action onPause, Action onPulse)
         {
             GameArt art = ui.Art;
             flash = ui.Picture(root, art.barFill, Center, Vector2.zero, Vector2.one * 4000f);
@@ -104,7 +103,7 @@ namespace PaperCityPanic.Game
             pulseReady.fillMethod = Image.FillMethod.Vertical;
             pulseReady.transform.SetAsFirstSibling();
             superReady = ui.Picture(pulsePlace, art.superButton, Center, Vector2.zero, Vector2.one * SuperSize).gameObject;
-            AddSuperSheet(root, art, isEndless ? SuperBelowGifts : SuperTop);
+            AddSuperSheet(root, art);
 
             bannerSheet = ui.Picture(root, art.paper, Top, new Vector2(0f, -330f), new Vector2(760f, 200f));
             banner = ui.Label(bannerSheet.rectTransform, "", 54, Center, Vector2.zero, new Vector2(700f, 180f), PaperUi.Ink);
@@ -113,9 +112,9 @@ namespace PaperCityPanic.Game
         }
 
         // Shown while Super mode runs: its name, and the time that is left.
-        private void AddSuperSheet(RectTransform root, GameArt art, float y)
+        private void AddSuperSheet(RectTransform root, GameArt art)
         {
-            RectTransform sheet = ui.Picture(root, art.red, Top, new Vector2(20f, y), new Vector2(460f, 130f)).rectTransform;
+            RectTransform sheet = ui.Picture(root, art.red, Top, new Vector2(20f, SuperTop), new Vector2(460f, 130f)).rectTransform;
             ui.Label(sheet, "SUPER!", 68, Center, new Vector2(0f, 14f), new Vector2(460f, 100f), Color.white);
             ui.Picture(sheet, art.barBack, Center, new Vector2(0f, -36f), new Vector2(SuperBar, 26f)).preserveAspect = false;
             Image left = ui.Picture(sheet, art.barFill, Center, Vector2.zero, new Vector2(SuperBar, 18f));
